@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horror Movie Suggestions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SECTION -->
+<div id="login-section" class="login-container">
+    <form class="login-box" onsubmit="return loginUser()">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+        <p id="error-msg"></p>
+    </form>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="main-content" style="display:none;">
+
+<header>
+    <h1>🎬 Horror Movie Suggestions</h1>
+    <p>Dare to Watch?</p>
+</header>
+
+<main class="movie-container">
+
+    <div class="movie-card">
+        <h2>The Conjuring</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi50vL4qYw90dA4IWpQivhdQl3qtYbHjYgHw&s">
+        <p>A paranormal horror film based on true events.</p>
+    </div>
+
+    <div class="movie-card">
+        <h2>Insidious</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/2d/Insidious_poster.jpg/250px-Insidious_poster.jpg">
+        <p>A terrifying story about astral projection.</p>
+    </div>
+
+    <div class="movie-card">
+        <h2>Hereditary</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRds9boE_82VSPUgACHWveh2C-j8Ju9Je1kWA&s ">
+        <p>A disturbing family horror movie.</p>
+    </div>
+
+    <div class="movie-card">
+        <h2>IT</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/5a/It_%282017%29_poster.jpg">
+        <p>A shape-shifting clown haunts a small town.</p>
+    </div>
+
+    <div class="movie-card">
+        <h2>The Ring</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeqdIVz4XqLGkRNRJQeHdmBZQDufAzAi_pzA&s">
+        <p>A cursed videotape with deadly consequences.</p>
+    </div>
+
+    <div class="movie-card">
+        <h2>Stranger Things</h2>
+        <img src="https://i.guim.co.uk/img/media/344f3917f3e40dbb745e498dd31ab84e4b098981/0_901_3000_2400/master/3000.jpg?width=1200&quality=85&auto=format&fit=max&s=ac0d4a27f8be74812ac9801331e6213c">
+        <p>What if the upside down is real?</p>
+    </div>
+
+    <div class="movie-card">
+        <h2>jju</h2>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 Horror Night</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
